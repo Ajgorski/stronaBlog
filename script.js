@@ -1,0 +1,90 @@
+$(document).ready(function(){
+  $("#select1").mouseenter(function(){
+    $("#selector1").fadeIn().delay(500)
+  })
+});
+$(document).ready(function(){
+  $("#selector1").mouseleave(function(){
+    $("#selector1").fadeOut().delay(300)
+  })
+});
+$(document).ready(function(){
+    $("#option1").mouseenter(function(){
+        $("#photoR1").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option1").mouseleave(function(){
+        $("#photoR1").fadeOut()
+    })
+})
+$(document).ready(function(){
+    $("#option2").mouseenter(function(){
+        $("#photoR2").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option2").mouseleave(function(){
+        $("#photoR2").fadeOut()
+    })
+})
+$(document).ready(function(){
+    $("#option3").mouseenter(function(){
+        $("#photoR3").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option3").mouseleave(function(){
+        $("#photoR3").fadeOut()
+    })
+})
+$(document).ready(function(){
+    $("#option4").mouseenter(function(){
+        $("#photoR4").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option4").mouseleave(function(){
+        $("#photoR4").fadeOut()
+    })
+})
+$(document).ready(function(){
+    $("#option5").mouseenter(function(){
+        $("#photoR5").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option5").mouseleave(function(){
+        $("#photoR5").fadeOut()
+    })
+})
+$(document).ready(function(){
+    $("#option6").mouseenter(function(){
+        $("#photoR6").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option6").mouseleave(function(){
+        $("#photoR6").fadeOut()
+    })
+})
+$(document).ready(function(){
+    $("#option7").mouseenter(function(){
+        $("#photoR7").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option7").mouseleave(function(){
+        $("#photoR7").fadeOut()
+    })
+})
+$(document).ready(function(){
+    $("#option8").mouseenter(function(){
+        $("#photoR8").fadeIn()
+    })
+})
+$(document).ready(function(){
+    $("#option8").mouseleave(function(){
+        $("#photoR8").fadeOut()
+    })
+})

@@ -1,0 +1,123 @@
+body{
+    margin: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(235, 234, 234);
+}
+header{
+    border: 0px 0px 3px 0px;
+    border-color: black;
+    border-bottom-style: solid;
+    height: 80px;
+    background-color: gray;
+    position: sticky;
+    top: 0;
+}
+img[id="logo"]{
+    max-width: 80px;
+    position: absolute;
+    left: 20px;
+    border-right: 1.8px;
+    border-right-style: solid;
+    border-color: black;
+    padding-right: 20px;
+}
+h1{
+    margin: 0px;
+    left: 200px;
+    position: absolute;
+    top: 20px;
+}
+h2{
+    margin: 0px;
+}
+h2[id="select1"]{
+    position: absolute;
+    left: 700px;
+    top: 25px;
+}
+h2[id="select2"]{
+    position: absolute;
+    left: 1000px;
+    top: 25px;
+}
+div[id="selector1"]{
+    position: absolute;
+    width: 180px;
+    height: auto;
+    top: 60px;
+    background-color: white;
+    box-shadow: 0 8px 6px -6px darkgray;
+    border: 1px;
+    border-style: solid;
+    border-color: lightgray;
+    left: 700px;
+    display: none;
+    padding-left: 20px;
+}
+div[id="gridR"]{
+    display: grid;
+    grid-template-columns: 300px;
+    gap:10px;
+    text-align: left;
+    
+}
+h2:hover{
+    cursor: pointer;
+}
+.optionsSelector1:hover{
+    cursor: pointer;
+}
+.photoR{
+    width: 200px;
+    align-self: right;
+    position: absolute;
+    left: 200px;
+    top: 0px;
+    height: 300px;
+    width: 420px;
+    display: none;
+}
+article{
+    margin: auto;
+    width: 800px;
+    max-height: 100%;
+    text-align: center;
+    height: 3600px;
+    border-style: none solid none solid;
+    border: 0px 1px 0px 1px;
+    border-color: gray;
+    box-shadow: 12px 0 15px -4px rgba(58, 59, 59, 0.8), -12px 0 8px -4px rgba(58, 59, 59, 0.8);
+    background-color: white;
+}
+h3{
+    padding-top: 20px;
+    font-size: 30px;
+    margin: 0px 20px 20px 20px;
+}
+img[id="descphotos"]{
+    max-width: 700px;
+    box-shadow: 12px 0 15px -4px rgba(58, 59, 59, 0.8), -12px 0 8px -4px rgba(58, 59, 59, 0.8);
+    margin: 50px 0px 50px 0px;
+}
+p[id="seriesdescription"]{
+    margin: 50px 30px 10px 30px;
+    font-size: large;
+    text-align: left;
+}
+p[id="gamesschedule"]{
+    text-align: left;
+}
+ul{
+    margin: 0px 0px 0px 20px;
+}
+footer{
+    height: 50px;
+    background-color: gray;
+    border-style: solid none none none;
+    border-width: 2px 0px 0px 0px;
+    padding-left: 30px;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
